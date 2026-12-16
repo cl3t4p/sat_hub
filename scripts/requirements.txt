@@ -3,7 +3,7 @@ numpy==1.26.4
 rasterio==1.4.3
 shapely==2.0.6
 scipy==1.15.1 
-pillow==12.3.0
+pillow==13.0.0
 sentinelhub==3.11.0
 sympy==1.13.3
 
